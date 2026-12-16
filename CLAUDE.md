@@ -29,6 +29,11 @@ The `spec-driven` skill walks it. Here, research and the plan go in the issue or
 is checked on the PR's Cloudflare preview, on a phone, before merge. Learnings go in the handbook's
 `docs/learnings.md`.
 
+**A change in `site/` is never merged without the developer's yes**, however small, because merging
+publishes it. Open the PR, check the preview, give them its link and what changed, and wait. "Build it
+without stopping" doesn't cover this; "publish it", said about that change, does. A change that touches
+nothing in `site/` merges as usual.
+
 ## Preview
 
 `.claude/launch.json` serves `site/` on port 4300. Pull requests also get a Cloudflare preview URL
