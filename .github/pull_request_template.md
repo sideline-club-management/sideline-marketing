@@ -14,6 +14,9 @@
 <!-- Each criterion, ticked, with how it was checked: a test, a screenshot, a command's output. -->
 
 - [ ] …
+- [ ] The plan was challenged by Codex and approved by the developer. Or: a small change, which skips both.
+      Or: Codex wasn't there, and the developer approved it
+- [ ] Built by: … Reviewed by: … (not the same one, unless it's a small change or Codex wasn't there)
 - [ ] The app's own checks pass (`npm run ci` and the touched Playwright specs, or `scripts/check`)
 - [ ] Code reviewed (`/code-review`), and security reviewed if it touches sign-in, RLS, uploads,
       payments or data leaving a device
