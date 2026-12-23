@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sideline Stats privacy policy — Sideline Community</title>
-  <meta name="description" content="Sideline Stats keeps every match and squad on your device. No analytics and no tracking. If you turn on sync, only your email address is readable by anyone but you." />
+  <meta name="description" content="Sideline Stats keeps every match and squad on your device. No analytics and no tracking. Sync and shared teams are optional, and what they send is encrypted on your device first." />
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -80,7 +80,7 @@
           </h1>
 
           <p class="text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
-            Every match you track and every squad you enter is kept on your own phone or tablet. If you turn on sync, it travels between your devices locked with a passphrase only you know.
+            Every match you track and every squad you enter is kept on your own phone or tablet. It goes further only if you turn on sync, or share a squad with the people who run the team with you, and then it is locked before it leaves.
           </p>
 
         </div>
@@ -91,7 +91,8 @@
     <section class="pb-20">
       <div class="max-w-3xl mx-auto px-4 sm:px-6">
         <div class="rounded-2xl bg-primary-50 border border-primary-100 p-6 sm:p-8">
-          <p class="text-slate-800 leading-relaxed"><span class="font-semibold">Without sync, Sideline Stats collects nothing.</span> Your matches, squads and club are written to a database on your own device and stay there, with no account and no analytics. <span class="font-semibold">With sync on, we hold one thing we can read: the email address you sign in with.</span> Your matches, squads and club go too, but encrypted on your device first, with a key made from your passphrase, which never leaves your devices. Nobody else can read them, us included.</p>
+          <p class="text-slate-800 leading-relaxed"><span class="font-semibold">Unless you turn on sync or join a shared team, Sideline Stats collects nothing.</span> Your matches, squads and club are written to a database on your own device and stay there, with no account and no analytics.</p>
+          <p class="mt-4 text-slate-800 leading-relaxed"><span class="font-semibold">With sync, we can read the email address you sign in with.</span> <span class="font-semibold">With a shared team, we can also see who is in it and when a match is being tracked.</span> Your players&rsquo; names, squads and matches are encrypted on your device before they are sent, and we aren&rsquo;t given the key.</p>
         </div>
 
         <h2 class="mt-12 text-2xl font-bold text-slate-900 tracking-tight">What the app stores, and where</h2>
@@ -102,17 +103,17 @@
           <li><span class="font-medium text-slate-700">Matches</span> &mdash; the teams, the code and rules, the venue and competition if you add them, and everything you log during the match: scores, wides, cards and substitutions, with their times and jersey numbers.</li>
           <li><span class="font-medium text-slate-700">Squads</span> &mdash; the players&rsquo; names and jersey numbers you enter, how you&rsquo;ve chosen their names to appear, and who was on each match&rsquo;s team sheet.</li>
           <li><span class="font-medium text-slate-700">Your club</span> &mdash; the name you type, and its crest if you choose one from your photos or files.</li>
-          <li><span class="font-medium text-slate-700">A few settings</span> &mdash; last match&rsquo;s set-up so next week&rsquo;s is quicker, which match is in progress, and when you last made a backup file. With sync on, also your sign-in, an ID for the device, and the key that unlocks your synced matches.</li>
+          <li><span class="font-medium text-slate-700">A few settings</span> &mdash; last match&rsquo;s set-up so next week&rsquo;s is quicker, which match is in progress, and when you last made a backup file. With sync or a shared team, also your sign-in, an ID for the device, and the keys that unlock what is synced and shared.</li>
         </ul>
 
-        <p class="mt-4 text-slate-600 leading-relaxed">Without sync, none of it is transmitted anywhere: the app makes no network requests at all, which is also why a whole match can be tracked in airplane mode at a pitch with no signal.</p>
+        <p class="mt-4 text-slate-600 leading-relaxed">Without sync or a shared team, none of it is transmitted anywhere: the app makes no network requests at all, which is also why a whole match can be tracked in airplane mode at a pitch with no signal.</p>
 
         <h2 class="mt-12 text-2xl font-bold text-slate-900 tracking-tight">Sync, if you turn it on</h2>
 
         <p class="mt-4 text-slate-600 leading-relaxed">Sync is optional, and off until you turn it on in Settings. It shares your matches, squads and club between your own phone and tablet.</p>
 
         <ul class="mt-4 space-y-2 list-disc pl-6 text-slate-600 leading-relaxed">
-          <li><span class="font-medium text-slate-700">Your email address</span> signs you in. We send a one-time code to it; there is no password. It is the same Sideline account that signs in to Sideline F&eacute;ile, and it is used for nothing else: no newsletters and no marketing.</li>
+          <li><span class="font-medium text-slate-700">Your email address</span> signs you in. We send a one-time code to it; there is no password. It is the same Sideline account that signs in to Sideline F&eacute;ile, and it is not used for newsletters or marketing.</li>
           <li><span class="font-medium text-slate-700">Your passphrase</span> is chosen by you and never sent anywhere. Before anything leaves your device it is encrypted (AES-256) with a key that your passphrase locks. Only the locked key is stored with us, so without your passphrase nobody can read what is synced, and nobody can reset it for you.</li>
           <li><span class="font-medium text-slate-700">What is stored:</span> one encrypted copy of your matches, squads and club for each device you sync, and the locked key, in a private folder only your account can reach. Your club&rsquo;s crest is not synced.</li>
           <li><span class="font-medium text-slate-700">When it syncs:</span> at full time, when you come back to the app, and when you tap Sync now. Never while a match is being tracked on that device.</li>
@@ -121,9 +122,29 @@
 
         <p class="mt-4 text-slate-600 leading-relaxed">Signing out of sync stops it on that device and leaves your matches there; the copy it last synced stays until you remove that device from another one, or delete your account.</p>
 
+        <h2 class="mt-12 text-2xl font-bold text-slate-900 tracking-tight">A shared team, if you make or join one</h2>
+
+        <p class="mt-4 text-slate-600 leading-relaxed">You can share one squad with the people who run the team with you, up to ten of you in all. They sign in with their own email address and join with a code you give them. Nothing else on your device is shared: not your other squads, and not your other matches.</p>
+
+        <ul class="mt-4 space-y-2 list-disc pl-6 text-slate-600 leading-relaxed">
+          <li><span class="font-medium text-slate-700">Who can read it:</span> everybody in the team can read that squad&rsquo;s players, by name and number, its club&rsquo;s name, and its matches, and can follow a match while it is being tracked. The person who shared the squad decides who that is, and whether each of them can change things or only look.</li>
+          <li><span class="font-medium text-slate-700">How it is protected:</span> it is encrypted (AES-256) on the device before it is sent, with a key made for the team. The code you give somebody is what unlocks that key for them. We store what is sent, and we aren&rsquo;t given the key.</li>
+          <li><span class="font-medium text-slate-700">What we can see:</span> the email address and account of each person in the team; which team they are in, when they joined and what they may do; the ID of the device tracking a match; the IDs, sizes and times of the squad, its matches and each thing logged, and whether it was a new entry, one taken back or the match&rsquo;s details. Not a name, a score, a squad or a club.</li>
+          <li><span class="font-medium text-slate-700">When it is sent:</span> a match is sent as it is tracked, when there is signal, and again when it is over. You can turn that off for any match, from its details.</li>
+          <li><span class="font-medium text-slate-700">How long it is kept:</span> what is sent during a match is deleted once the finished match is stored, or after 14 days. A code nobody has used stops working after a week. The rest is kept until the team ends.</li>
+        </ul>
+
+        <p class="mt-4 text-slate-600 leading-relaxed"><span class="font-medium text-slate-700">Removing somebody can&rsquo;t take back what they have.</span> They can&rsquo;t get anything new from that moment, and the app clears the squad, and the matches it brought them, from their devices the next time those have signal. Matches they tracked themselves stay with them by number, without names. It can&rsquo;t reach a device that never comes back online, a backup file they made, or anything they wrote down or photographed.</p>
+
+        <p class="mt-4 text-slate-600 leading-relaxed">When the person who owns the team ends it, or deletes their account, everything we store for it is deleted, and everybody keeps what is already on their own devices.</p>
+
+        <p class="mt-4 text-slate-600 leading-relaxed"><span class="font-medium text-slate-700">Encryption protects your squad from anybody who gets into our servers. It isn&rsquo;t a promise about us:</span> we write the app that does the encrypting, so you are trusting us to keep it honest. If that ever changed, this page would say so first.</p>
+
+        <p class="mt-4 text-slate-600 leading-relaxed">Whoever shares a squad agrees to <a href="/terms/stats" class="font-medium text-primary-600 hover:text-primary-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 rounded">the terms for sharing a squad</a>, which say what each of us is responsible for.</p>
+
         <h2 class="mt-12 text-2xl font-bold text-slate-900 tracking-tight">Who else processes it</h2>
 
-        <p class="mt-4 text-slate-600 leading-relaxed"><span class="font-medium text-slate-700">Supabase</span> hosts the sign-in system, which emails your sign-in code, and stores the encrypted files, in its EU (Ireland) region. Like any server, it keeps routine logs of requests, such as IP addresses and times, for a short period. There is no analytics service, no advertising network, and no tracking of any kind.</p>
+        <p class="mt-4 text-slate-600 leading-relaxed"><span class="font-medium text-slate-700">Supabase</span> hosts the sign-in system, which emails your sign-in code, and stores what you sync and what a team shares, encrypted, in its EU (Ireland) region. Like any server, it keeps routine logs of requests, such as IP addresses and times, for a short period. There is no analytics service, no advertising network, and no tracking of any kind.</p>
 
         <h2 class="mt-12 text-2xl font-bold text-slate-900 tracking-tight">Backup files, and anything you share</h2>
 
@@ -136,10 +157,10 @@
         <h2 class="mt-12 text-2xl font-bold text-slate-900 tracking-tight">What the app does not do</h2>
 
         <ul class="mt-5 space-y-3">
-          <li class="flex gap-3 text-slate-600"><svg class="w-5 h-5 text-primary-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>No account unless you turn on sync, and then only an email address.</span></li>
+          <li class="flex gap-3 text-slate-600"><svg class="w-5 h-5 text-primary-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>No account unless you turn on sync or join a team, and then only an email address to sign in with.</span></li>
           <li class="flex gap-3 text-slate-600"><svg class="w-5 h-5 text-primary-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>No analytics, crash reporting or usage measurement built into the app.</span></li>
           <li class="flex gap-3 text-slate-600"><svg class="w-5 h-5 text-primary-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>No advertising, and no advertising identifiers.</span></li>
-          <li class="flex gap-3 text-slate-600"><svg class="w-5 h-5 text-primary-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>No tracking, and nothing sold or shared with any third party.</span></li>
+          <li class="flex gap-3 text-slate-600"><svg class="w-5 h-5 text-primary-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>No tracking, and nothing sold. What you share with a team goes to the people in it and nobody else.</span></li>
           <li class="flex gap-3 text-slate-600"><svg class="w-5 h-5 text-primary-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>No location data, and no access to your contacts.</span></li>
           <li class="flex gap-3 text-slate-600"><svg class="w-5 h-5 text-primary-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>No photographs of people. The only picture the app takes in is your club&rsquo;s crest, and it stays on your device.</span></li>
         </ul>
@@ -151,7 +172,7 @@
         <p class="mt-4 text-slate-600 leading-relaxed">Sideline Stats is a tool for the adults who run a team: coaches, mentors and club PROs. It is not directed at children. A juvenile squad is still a list of children, though, so the app is built around that:</p>
 
         <ul class="mt-4 space-y-2 list-disc pl-6 text-slate-600 leading-relaxed">
-          <li>Players&rsquo; names leave your device only in a file you choose to share, or, with sync on, encrypted so that only your own devices can read them.</li>
+          <li>Players&rsquo; names leave your device only in something you choose to share, such as a card, a timeline or a file; or encrypted, for your own devices with sync, or for the people in a team you share the squad with. Before a juvenile squad is shared with a team, the app asks you to confirm that you may.</li>
           <li>Every event is recorded against a jersey number, not a name. A name is only looked up when it is shown, so correcting a name corrects every match.</li>
           <li>You choose how names appear &mdash; full name, surname, initials or number only &mdash; and for a juvenile squad the app asks before saving rather than assuming.</li>
           <li>You don&rsquo;t need names at all. A match tracked with numbers only works exactly the same.</li>
@@ -161,9 +182,11 @@
 
         <h2 class="mt-12 text-2xl font-bold text-slate-900 tracking-tight">Your information, and your control over it</h2>
 
-        <p class="mt-4 text-slate-600 leading-relaxed">On your device, it&rsquo;s all under your control: correct or shorten a name in the squad at any time, or forget a player entirely. Forgetting a player removes their name from the squad and from every match, which then shows only the number they wore; the scores themselves don&rsquo;t change, and it can&rsquo;t be undone. With sync on, a forgotten player is forgotten on your other devices and in the synced copies too. Deleting the app deletes everything the app has stored on that device. Backup files you have made are separate copies, so a forgotten name stays in any made earlier until you delete them wherever you saved or sent them.</p>
+        <p class="mt-4 text-slate-600 leading-relaxed">On your device, it&rsquo;s all under your control: correct or shorten a name in the squad at any time, or forget a player entirely. Forgetting a player removes their name from the squad and from every match, which then shows only the number they wore; the scores themselves don&rsquo;t change, and it can&rsquo;t be undone. With sync on, a forgotten player is forgotten on your other devices and in the synced copies too. In a shared team, the owner, and anybody who can change things, can correct or forget a player, and it reaches everybody&rsquo;s devices the next time they have signal. Deleting the app deletes everything the app has stored on that device. Backup files you have made are separate copies, so a forgotten name stays in any made earlier until you delete them wherever you saved or sent them.</p>
 
-        <p class="mt-4 text-slate-600 leading-relaxed">If you use sync, you can ask for a copy of what we hold about you (your email address, and the encrypted files, which only your passphrase opens), ask for it to be corrected, or ask for it to be deleted. You can delete your account and everything synced yourself, in Settings &rarr; Sync, or by email: <a href="/delete-account" class="font-medium text-primary-600 hover:text-primary-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 rounded">how to delete your Sideline account</a>.</p>
+        <p class="mt-4 text-slate-600 leading-relaxed">If you are a player, or a player&rsquo;s parent, and a team holds a name you want corrected or removed, ask the club or whoever runs the team. We can&rsquo;t read it, so we can&rsquo;t find it, but write to us if you can&rsquo;t reach them, and we will do what we can to help.</p>
+
+        <p class="mt-4 text-slate-600 leading-relaxed">If you have an account, you can ask for a copy of what we hold about you, ask for it to be corrected, or ask for it to be deleted. That is your email address, the teams you are in, and the encrypted files, which only your passphrase or your team&rsquo;s key opens. You can delete your account and everything stored with it yourself, in Settings &rarr; Sync, or by email: <a href="/delete-account" class="font-medium text-primary-600 hover:text-primary-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 rounded">how to delete your Sideline account</a>. If you are unhappy with how we handle your information, you can complain to the <a href="https://www.dataprotection.ie" class="font-medium text-primary-600 hover:text-primary-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 rounded">Data Protection Commission</a> in Ireland, or the <a href="https://ico.org.uk" class="font-medium text-primary-600 hover:text-primary-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 rounded">Information Commissioner&rsquo;s Office</a> in the UK.</p>
 
         <h2 class="mt-12 text-2xl font-bold text-slate-900 tracking-tight">Changes to this policy</h2>
 
@@ -171,10 +194,12 @@
 
         <h2 class="mt-12 text-2xl font-bold text-slate-900 tracking-tight">Getting in touch</h2>
 
+        <p class="mt-4 text-slate-600 leading-relaxed">Niall McKinney runs Sideline Community, and is responsible for the information described here as ours: the email address you sign in with, and who is in which team. We only email you to sign you in, or if something about how we look after your information or the terms is changing.</p>
+
         <p class="mt-4 text-slate-600 leading-relaxed">
           <a href="mailto:privacy@sideline.community" class="font-medium text-primary-600 hover:text-primary-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 rounded">privacy@sideline.community</a>
         </p>
-        <p class="mt-14 text-sm text-slate-500">Last updated 11 November 2026.</p>
+        <p class="mt-14 text-sm text-slate-500">Last updated 23 December 2026.</p>
       </div>
     </section>
 
